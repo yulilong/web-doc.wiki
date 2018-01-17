@@ -25,3 +25,18 @@ HTML`<input>`元素用于为基于Web的表单创建交互式控件，以便接�
 ### type   
 
 控件类型的显示。如果这个属性没有指定，默认的类型是 text。可用的值包括：   
+
+
+<table>
+    <tr>
+        <th rowspan="2">值班人员</th>
+        <th>星期一</th>
+        <th>星期二</th>
+        <th>星期三</th>
+    </tr>
+    <tr>
+        <td>李强</td>
+        <td>张明</td>
+        <td>王平</td>
+    </tr>
+</table>
