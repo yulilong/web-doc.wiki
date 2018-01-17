@@ -82,22 +82,34 @@ HTML5中标准的html文档引入的样式文本和脚本文本
 
 ### 1、新增标签   
 
-* 新增语义标签
+* 新增段落和提纲      
 
-> `<article>、<footer>、<header>、<nav>、<section>`    
+> HTML5中新的提纲和节段元素一览:`<section>`,`<article>`,`<nav>`,`<header>`,`<footer>`,`<aside>`和`<hgroup>`. 
+
+* 新的语义标签    
+
+> `<mark>`，`<figure>`，`<figcaption>`，`<data>`，`<time>`，`<output>`，`<progress>`，或者`<meter>`和`<main>`，     
+> 这增加了有效的 HTML5 元素的数量。    
 
 * 嵌入视频和音频   
 
-> `<audio> 和 <video>`    
+> `<audio> 和 <video>`元素嵌入和允许操作新的多媒体内容。    
 
 * 增强表单控件类型      
 
+> HTML5中对web表单的改进：强制验证 API，一些新的属性，`<input>`属性type的一些新值:     
 > `calendar、date、time、email、url、search`    
+> 新的 <output> 元素。
 
 * 改进`<iframe>`     
 
-> 精确控制`<iframe>`元素的安全级别以及期望的渲染      
+> 使用`sandbox`、`seamless`和`srcdoc`属性，作者们现在可以精确控制`<iframe>`元素的安全级别以及期望的渲染。
 
 * 直接嵌入数学公式     
 
-> `<MathML>`
+> `<MathML>`允许直接嵌入数学公式。      
+
+### 2、通信升级： 能够使客户端和服务器之间通过创新的技术方法进行通信      
+
+* Web Sockets（全双工通信协议）   
+> 允许在页面和服务器之间建立持久连接并通过这种方法来交换非 HTML 数据。     
