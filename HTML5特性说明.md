@@ -22,4 +22,54 @@ HTML5 是定义 HTML 标准的最新的版本。 该术语表示两个不同的�
 [HTML5](http://www.w3school.com.cn/html/html5_intro.asp) 是跨平台的，被设计为在不同类型的硬件（PC、平板、手机、电视机等等）之上运行。    
 只要用户的设备支持HTML5，基于HTML5的web程序就可以无障碍的运行！      
 
+### 3、简单易用性     
 
+相对HTML4.01，HTML5更加简单实用，没有XHTML2.0那样严格的语法规则。       
+
+#### 3.1、简化的DOCTYPE声明   
+
+HTML4.01标准版本的DOCTYPE的声明     
+```
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://ww.w3.org/TR/html4/strict.dtd"> 
+```    
+
+HTML4.01基于框架的HTML文档版本的DOCTYPE的声明     
+```
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN" "http://ww.w3.org/TR/html4/frameset.dtd"> 
+```
+
+HTML5中的DOCTYPE声明(对字母大小写不敏感)     
+```
+<!DOCTYPE HTML>
+```    
+
+3.2、简化的编码字符集     
+
+对于HTML4.01标准编码字符集声明     
+```
+<meta http = "Content-Type" content = "text/html;chatset = utf-8">
+```    
+
+HTML5的编码字符集声明    
+```
+<metachatset = "utf-8">
+```    
+
+3.3、简化的样式表和脚本引入    
+
+HTML4.01标准的html文档中引入的样式表和脚本文本      
+```
+<link href = "test.css" type = "text/css" rel = "stylesheet"> 
+<script src = "test.js" type = "text/javascript"></script>
+```    
+
+HTML5中标准的html文档引入的样式文本和脚本文本     
+```
+<link href = "test.css" rel = "stylesheet">
+<script src = "test.js"></scritpt>
+```   
+
+### 4、用户友好性    
+
+强化web页面的变现性能：Audio、video、canvas 等标签元素的引入。   
+提高用户体验度：地理位置服务、本地数据存储、文件上传、离线应用等新特性。         
