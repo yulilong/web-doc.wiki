@@ -113,3 +113,5 @@ HTML5中标准的html文档引入的样式文本和脚本文本
 
 * Web Sockets（全双工通信协议）   
 > 允许在页面和服务器之间建立持久连接并通过这种方法来交换非 HTML 数据。     
+
+* Server-sent events
