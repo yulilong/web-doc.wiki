@@ -1,4 +1,6 @@
 
+***
+
 ## 一、HTML5介绍   
 
 [HTML5](http://www.html5tricks.com/what-is-html5.html)是最新一代的HTML标准，它不仅拥有HTML中所有的特性，而且增加了许多实用的特性，如视频、音频、画布（canvas）等。2012年12月17日，万维网联盟（W3C）正式宣布凝结了大量网络工作者心血的HTML5规范已经正式定稿。根据W3C的发言稿称：“HTML5是开放的Web网络平台的奠基石。”     
@@ -73,3 +75,29 @@ HTML5中标准的html文档引入的样式文本和脚本文本
 
 强化web页面的变现性能：Audio、video、canvas 等标签元素的引入。   
 提高用户体验度：地理位置服务、本地数据存储、文件上传、离线应用等新特性。         
+
+参考资料：https://www.cnblogs.com/zxjwlh/p/4460330.html     
+
+## 三、HTML5新特性   
+
+### 1、新增标签   
+
+* 新增语义标签
+
+> `<article>、<footer>、<header>、<nav>、<section>`    
+
+* 嵌入视频和音频   
+
+> `<audio> 和 <video>`    
+
+* 增强表单控件类型      
+
+> `calendar、date、time、email、url、search`    
+
+* 改进`<iframe>`     
+
+> 精确控制`<iframe>`元素的安全级别以及期望的渲染      
+
+* 直接嵌入数学公式     
+
+> `<MathML>`
