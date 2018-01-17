@@ -1,6 +1,3 @@
-
-***
-
 ## 一、HTML5介绍   
 
 [HTML5](http://www.html5tricks.com/what-is-html5.html)是最新一代的HTML标准，它不仅拥有HTML中所有的特性，而且增加了许多实用的特性，如视频、音频、画布（canvas）等。2012年12月17日，万维网联盟（W3C）正式宣布凝结了大量网络工作者心血的HTML5规范已经正式定稿。根据W3C的发言稿称：“HTML5是开放的Web网络平台的奠基石。”     
