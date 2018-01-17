@@ -263,6 +263,23 @@ HTML5 的拖放 API 能够支持在网站内部和网站之间拖放项目。同
 > - 多栏布局`column-count`、`column-width`    
 > - 弹性布局`Flexible`    
 
+### 8、硬件设备访问    
+
+* [使用地理位置定位](https://developer.mozilla.org/zh-CN/docs/Web/Guide/HTML/HTML5)     
+> HTML5 Geolocation API 用于获得用户的地理位置。    
+> 鉴于该特性可能侵犯用户的隐私，除非用户同意，否则用户位置信息是不可用的。一般网页在调用此信息时，会弹出权限申请窗口。   
+
+* [触控事件](https://developer.mozilla.org/zh-CN/docs/Web/API/Touch_events)    
+> 对用户按下触控屏的事件做出反应的处理程序。   
+
+* [检测设备方向](https://developer.mozilla.org/zh-CN/docs/Web/API/Detecting_device_orientation)     
+> 让用户在运行浏览器的设备变更方向时能够得到信息。这可以被用作一种输入设备（例如制作能够对设备位置做出反应的游戏）或者使页面的布局跟屏幕的方向相适应（横向或纵向）。     
+
+----------------
+***参考资料***   
+mnd： https://developer.mozilla.org/zh-CN/docs/Web/Guide/HTML/HTML5     
+http://www.ganecheng.tech/blog/52819118.html    
+
 
 
 
