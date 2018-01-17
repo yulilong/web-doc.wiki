@@ -242,7 +242,26 @@ HTML5 的拖放 API 能够支持在网站内部和网站之间拖放项目。同
 * [指针锁定 API](https://developer.mozilla.org/zh-CN/docs/API/Pointer_Lock_API)    
 允许锁定到内容的指针，这样游戏或者类似的应用程序在指针到达窗口限制时也不会失去焦点。    
 
-* 
+### 7、样式设计：全面支持CSS3    
+
+* 新的背景样式特性   
+> 现在可以使用`box-shadow`给逻辑框设置一个阴影，而且还可以设置 多背景。   
+
+* 更精美的边框  
+> 现在不仅可以使用图像来格式化边框，使用`border-image`和它关联的普通属性，而且可以通过`border-radius`属性来支持圆角边框。    
+
+* 为你的样式设置动画   
+> 使用 CSS Transitions 以在不同的状态间设置动画，或者使用 CSS Animations 在页面的某些部分设置动画而不需要一个触发事件，你现在可以在页面中控制移动元素了。    
+
+* 排版方面的改进   
+> - 文字溢出`text-overflow`和 断字`hyphenation`    
+> - 文字阴影`text-shadow`和 文本修饰`text-decorations`    
+> - 使用自定义字体`@font-face`      
+
+* 新的展示性布局    
+> 为了提高设计的灵活性，已经有两种新的布局被添加了进来:    
+> - 多栏布局`column-count`、`column-width`    
+> - 弹性布局`Flexible`    
 
 
 
