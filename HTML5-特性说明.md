@@ -277,8 +277,8 @@ HTML5 的拖放 API 能够支持在网站内部和网站之间拖放项目。同
 
 ----------------
 ***参考资料***   
-mnd： https://developer.mozilla.org/zh-CN/docs/Web/Guide/HTML/HTML5     
-http://www.ganecheng.tech/blog/52819118.html    
+mnd： https://developer.mozilla.org/zh-CN/docs/Web/Guide/HTML/HTML5        
+http://www.ganecheng.tech/blog/52819118.html       
 
 
 
