@@ -180,9 +180,69 @@ Firefox 3 支持 WHATWG 在线和离线事件，这可以让应用程序和扩�
 HTML5 的 canvas 元素使用 JavaScript 在网页上绘制图像。      
 画布是一个矩形区域，您可以控制其每一像素。     
 canvas 拥有多种绘制路径、矩形、圆形、字符以及添加图像的方法。     
+HTML5文本API现在由`<canvas>`元素支持。
 
+#### 5.2、[网页图形库（WebGL）](https://developer.mozilla.org/zh-CN/docs/Web/API/WebGL_API)     
 
+WebGL（全写Web Graphics Library）是一种3D绘图标准，这种绘图技术标准允许把JavaScript和OpenGL ES 2.0结合在一起，通过增加OpenGL ES 2.0的一个JavaScript绑定，WebGL可以为HTML5 Canvas提供硬件3D加速渲染，这样Web开发人员就可以借助系统显卡来在浏览器里更流畅地展示3D场景和模型了，还能创建复杂的导航和数据视觉化。显然，WebGL技术标准免去了开发网页专用渲染插件的麻烦，可被用于创建具有复杂3D结构的网站页面，甚至可以用来设计3D网页游戏等等。        
+demo：http://www.oschina.net/news/26547/webgl-chrome/    
 
+#### 5.3、[可缩放矢量图形（SVG](https://developer.mozilla.org/zh-CN/docs/Web/SVG)     
+
+一个基于 XML 的可以直接嵌入到 HTML 中的矢量图像格式。    
+SVG是用于描述二维矢量图形的一种图形格式。     
+与其他图像格式相比，使用 SVG 的优势在于：    
+> -SVG 可被非常多的工具读取和修改（比如记事本）     
+> -SVG 与 JPEG 和 GIF 图像比起来，尺寸更小，且可压缩性更强      
+> -SVG 是可伸缩的      
+> -SVG 图像可在任何的分辨率下被高质量地打印       
+> -SVG 可在图像质量不下降的情况下被放大     
+> -SVG 图像中的文本是可选的，同时也是可搜索的（很适合制作地图）     
+> -SVG 可以与 Java 技术一起运行      
+> -SVG 是开放的标准       
+> -SVG 文件是纯粹的 XML        
+
+### 6、性能 & 集成：提供了非常显著的性能优化和更有效的计算机硬件使用   
+
+* [网页后台任务（Web Workers）](https://developer.mozilla.org/zh-CN/docs/Web/API/Web_Workers_API)     
+
+当在 HTML 页面中执行脚本时，页面的状态是不可响应的，直到脚本已完成。       
+
+Ajax向服务器端发送请求，是异步接收响应的。不然页面会卡住。    
+
+Web Workers 是运行在浏览器后台的 JavaScript，独立于其他脚本，不会影响页面的性能。您可以继续做任何愿意做的事情：点击、选取内容等等，而此时 Web Workers 在后台运行。    
+
+* [XMLHttpRequest](https://developer.mozilla.org/zh-CN/docs/Web/API/XMLHttpRequest) Level 2   
+允许异步读取页面的某些部分，允许其显示动态内容，根据时间和用户行为而有所不同。这是在[Ajax](https://developer.mozilla.org/zh-CN/docs/Web/Guide/AJAX)背后的技术。    
+
+* 即时编译的 JavaScript 引擎   
+新一代的 JavaScript 引擎功能更强大，性能更杰出。    
+
+* History API     
+允许对浏览器历史记录进行操作。这对于那些交互地加载新信息的页面尤其有用。    
+
+* [contentEditable 属性：把你的网站改变成 wiki !](https://developer.mozilla.org/zh-CN/docs/Web/Guide/HTML/Content_Editable)     
+页面元素可编辑，HTML5 已经把 contentEditable 属性标准化了。    
+
+* [拖放 API(Drag and Drop API)](https://developer.mozilla.org/zh-CN/docs/Web/API/HTML_Drag_and_Drop_API)     
+HTML5 的拖放 API 能够支持在网站内部和网站之间拖放项目。同时也提供了一个更简单的供扩展和基于 Mozilla 的应用程序使用的 API。     
+
+* [HTML 中的焦点管理](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Focus_management_in_HTML)    
+支持新的 HTML5 `activeElement`和`hasFocus`属性。     
+
+* [基于 Web 的协议处理程序](https://developer.mozilla.org/zh-CN/docs/Web/API/Navigator/registerProtocolHandler/Web-based_protocol_handlers)     
+你现在可以使用`navigator.registerProtocolHandler()`方法把 web 应用程序注册成一个协议处理程序。    
+
+* [requestAnimationFrame](https://developer.mozilla.org/zh-CN/docs/Web/API/Window/requestAnimationFrame)     
+允许控制动画渲染以获得更优性能。    
+
+* 全屏API     
+为一个网页或者应用程序控制使用整个屏幕，而不显示浏览器界面。    
+
+* [指针锁定 API](https://developer.mozilla.org/zh-CN/docs/API/Pointer_Lock_API)    
+允许锁定到内容的指针，这样游戏或者类似的应用程序在指针到达窗口限制时也不会失去焦点。    
+
+* 
 
 
 
