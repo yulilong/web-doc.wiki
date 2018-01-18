@@ -2,7 +2,7 @@
 
 HTML`<input>`元素用于为基于Web的表单创建交互式控件，以便接受来自用户的数据。    
 
-| 名称       | 作用          |
+| 名称       | 介绍         |
 |----------:|:--------------|
 | 内容分类    | 流动区域; 内容区域; 交互式内容（如果不是处于隐藏状态）; 列表，可标签，可提交，可重置，与表单相关的元素。 |
 | 允许的内容  | 无，这是一个void元素 |
@@ -22,8 +22,62 @@ HTML`<input>`元素用于为基于Web的表单创建交互式控件，以便接�
 
 input元素支持[全局属性](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Global_attributes)，以及以下属性。     
 
+<table>
+    <tr>
+        <th>属性</th>
+        <th>值</th>
+        <th>描述</th>
+    </tr>
+    <tr>
+        <td>type </td>
+        <td>
+          text  <br>
+          password  <br>
+          button  <br>
+          radio   <br>
+          checkbox   <br>
+          file   <br>
+          hidden   <br>
+          image   <br>
+          reset   <br>
+          submit   <br>
+          HTML5新增：  <br>
+          date   <br>
+          datetime   <br>
+          datetime-local  <br>
+          time    <br>
+          week    <br>
+          month    <br>
+          color    <br>
+          email    <br>
+          number    <br>
+          range    <br>
+          tel <br>
+          url <br>
+          search <br>
+        </td>
+        <td>规定 input 元素的类型，如果这个属性没有指定，默认的类型是 text。</td>
+    </tr>
+    <tr>
+      <td>accept</td>
+      <td>
+        1. 以 STOP 字符 (U+002E) 开始的文件扩展名。（例如：".jpg,.png,.doc"） <br>
+        一个有效的 MIME 类型 <br>
+        HTML5新增：  <br>
+        2. `audio/*`音频文件 <img src="http://p1ibqa9uh.bkt.clouddn.com/18-1-18/22359500.jpg" height="15px"> <br>
+        3. `video/*`视频文件 <br>
+        4. `image/*`图片文件 <br>
+      </td>
+      <td>如果该元素的 type 属性的值是file,则该属性表明了服务器端可接受的文件类型；否则它将被忽略。该属性的值必须为一个逗号分割的列表,包含了多个唯一的内容类型声明</td>
+    </tr>
+  </table> 
+
+
+
 | 名称      | 介绍           |
-|----------|:--------------|
+|----------|:---------------|
+| type     | input控件类型的显示。如果这个属性没有指定，默认的类型是 text。 |
+
 
 ### type   
 
