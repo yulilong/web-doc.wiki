@@ -284,8 +284,8 @@ HTML5新增加的值：
 
 ### type属性值的兼容性   
 
-| 值      | IE          | Firefox | Chrome | Safari | iOS Safari | Opera Mini|
-|------:|:------|:-----|:-----|:-----|:-----|:-----|
+| 值      | IE    | Edge     | Firefox | Chrome | Safari | iOS Safari | Opera Mini|Chrome for Android|
+|------:|:------|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 
 
 
