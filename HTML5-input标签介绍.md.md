@@ -77,19 +77,19 @@ HTML5新增加的值：
 
 | 名字      | 作用           |
 |----------:|:--------------|
-| color     | 用于指定颜色的控件。  |
 | date      | 用于输入日期的控件（年，月，日，不包括时间）。 |
 | datetime  | 基于 UTC 时区的日期时间输入控件（时，分，秒及几分之一秒）。 |
 | datetime-local | 用于输入日期时间控件，不包含时区。  |
-| email     | 用于编辑 e-mail 的字段。 合适的时候可以使用 :valid 和 :invalid CSS 伪类。 |    
+| time      | 用于输入不含时区的时间控件。   |   
+| week      | 用于输入一个由星期-年组成的日期，日期不包括时区。 | 
 | month     | 用于输入年月的控件，不带时区。 | 
+| color     | 用于指定颜色的控件。  |
+| email     | 用于编辑 e-mail 的字段。 合适的时候可以使用 :valid 和 :invalid CSS 伪类。 |    
 | number    | 用于输入浮点数的控件。   |
 | range     | 用于输入不精确值控件。如果未指定相应的属性，控件使用如下缺省值：`min：0`,`max：100`,`value：min + (max-min)/2，或当 max 小于 min 时使用 min`,`step：1`   |
-| search    | 用于输入搜索字符串的单行文本字段。换行会被从输入的值中自动移除。  |
 | tel       | 用于输入电话号码的控件；换行会被自动从输入的值中移除A，但不会执行其他语法。可以使用属性，比如 pattern 和 maxlength 来约束控件输入的值。恰当的时候，可以应用 :valid 和 :invalid CSS 伪类。  |   
-| time      | 用于输入不含时区的时间控件。   |   
 | url       | 用于编辑URL的字段。 The user may enter a blank or invalid address. 换行会被自动从输入值中移队。可以使用如：pattern 和 maxlength 样的属性来约束输入的值。 恰当的时候使可以应用 :valid 和 :invalid CSS 伪类。  |    
-| week      | 用于输入一个由星期-年组成的日期，日期不包括时区。 | 
+| search    | 用于输入搜索字符串的单行文本字段。换行会被从输入的值中自动移除。  |
 
 
 
