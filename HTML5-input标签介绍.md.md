@@ -2,7 +2,7 @@
 
 HTML`<input>`元素用于为基于Web的表单创建交互式控件，以便接受来自用户的数据。    
 
-| 题目       | 作用          |
+| 名称       | 作用          |
 |----------:|:--------------|
 | 内容分类    | 流动区域; 内容区域; 交互式内容（如果不是处于隐藏状态）; 列表，可标签，可提交，可重置，与表单相关的元素。 |
 | 允许的内容  | 无，这是一个void元素 |
@@ -20,7 +20,10 @@ HTML`<input>`元素用于为基于Web的表单创建交互式控件，以便接�
 
 ## input的属性介绍   
 
-该元素支持[全局属性](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Global_attributes)，以及以下属性。     
+input元素支持[全局属性](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Global_attributes)，以及以下属性。     
+
+| 名称      | 介绍           |
+|----------|:--------------|
 
 ### type   
 
