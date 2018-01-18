@@ -192,7 +192,7 @@ input元素支持[全局属性](https://developer.mozilla.org/zh-CN/docs/Web/HTM
   </table>
 
 
-### type   
+### type属性中值的介绍   
 
 控件类型的显示。如果这个属性没有指定，默认的类型是 text。可用的值包括：   
 
@@ -282,7 +282,10 @@ HTML5新增加的值：
 
 测试网站见上面。   
 
+### type属性值的兼容性   
 
+| 值      | IE          | Firefox | Chrome | Safari | iOS Safari | Opera Mini|
+|------:|:------|:-----|:-----|:-----|:-----|:-----|
 
 
 
