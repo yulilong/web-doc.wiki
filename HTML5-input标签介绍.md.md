@@ -284,9 +284,32 @@ HTML5新增加的值：
 
 ### type属性值的兼容性   
 
-| 值      | IE    | Edge     | Firefox | Chrome | Safari | Opera Mini|
+| 值      | IE    | Edge     | Firefox | Chrome | Safari | Opera | 
 |------:|:------|:-----|:-----|:-----|:-----|:-----|
+| [date, time, datetime-local, month & week](https://caniuse.com/#search=date) | 不支持（6~11） | 13以上 | 57以上部分支持 | 25以上 | 不支持 | 10.1以上 | 
+| [color](https://caniuse.com/#search=color%20input) | 不支持（6~11）| 14以上 | 29以上 | 20以上 | 11以上 | 17以上 |  
+| [Email, telephone & URL](https://caniuse.com/#search=Email,%20telephone%20%26%20URL) | 10以上 | 12以上 | 4以上 | 5以上 | 5以上 | 10.1以上 |    
 
+
+
+
+
+
+
+
+
+
+
+
+
+### 其他信息   
+
+|       |      |
+|------:|:------|
+|百度统计浏览器市场份额 |  http://tongji.baidu.com/data/browser    
+| Opera 浏览器 | http://www.opera.com/zh-cn  、   http://www.oupeng.com/     |
+| Firefox 浏览器 | http://www.firefox.com.cn/   
+| Chrome 浏览器（需科学上网）  | https://www.google.cn/chrome/browser/desktop/index.html    
 
 
 
