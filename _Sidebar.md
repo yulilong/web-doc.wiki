@@ -7,4 +7,4 @@
 * JS
 
 * 其他文档     
- - 
+ - [git使用规范](https://github.com/yulilong/web-doc/wiki/git使用规范)      
