@@ -49,3 +49,52 @@ develop分支一般是主开发分支，develop分支源码始终体现下个发
 
 ![](http://p1ibqa9uh.bkt.clouddn.com/18-1-29/38482669.jpg)      
 
+## 四、 提交信息的格式    
+
+每次提交，Commit message 都包括三个部分：header，body 和 footer。    
+其中，header 是必需的，body 和 footer 可以省略。    
+不管是哪一个部分，任何一行都不得超过72个字符（或100个字符）。这是为了避免自动换行影响美观。    
+```
+# header(标题行)：建议50个字符以内，描述主要变更内容
+#
+# body(主体内容)：更详细的说明文本，建议72个字符以内。 需要描述的信息包括:
+# * 为什么这个变更是必须的? 它可能是用来修复一个bug，增加一个feature，提升性能、可靠性、稳定性等等
+# * 他如何解决这个问题? 具体描述解决问题的步骤
+# * 是否存在副作用、风险? 
+#
+# footer(尾部)：如果需要的化可以添加一个链接到issue地址或者其它文档，或者关闭某个issue。
+```
+
+### header    
+
+Header部分只有一行，包括三个字段：type（必需）、scope（可选）和subject（必需）。     
+
+* type: 用于说明 commit 的类别，只允许使用下面7个标识。     
+> - feat：新功能（feature）    
+> - fix：修补bug   
+> - docs：文档（documentation）   
+> - style： 格式（不影响代码运行的变动）   
+> - refactor：重构（即不是新增功能，也不是修改bug的代码变动）   
+> - test：增加测试   
+> - chore：构建过程或辅助工具的变动   
+> 如果type为feat和fix，则该 commit 将肯定出现在 Change log 之中。其他情况（docs、chore、style、refactor、test）由你决定，要不要放入 Change log，建议是不要。     
+
+* scope: scope用于说明 commit 影响的范围，比如数据层、控制层、视图层等等，视项目不同而不同。   
+> 如果你的修改影响了不止一个scope，你可以使用*代替。     
+
+* subject: commit 目的的简短描述，不超过50个字符。       
+
+### body    
+
+Body 部分是对本次 commit 的详细描述，可以分成多行。       
+> - 使用第一人称现在时，比如使用change而不是changed或changes。   
+> - 应该说明代码变动的动机，以及与以前行为的对比。    
+
+### footer   
+
+Footer 部分只用于以下情况：     
+> - 不兼容变动: 如果当前代码与上一个版本不兼容，则 Footer 部分以BREAKING CHANGE开头，后面是对变动的描述、以及变动理由和迁移方法。   
+> - 关闭 Issue: 如果当前 commit 针对某个issue，那么可以在 Footer 部分关闭这个 issue 。    
+> - Revert: 还有一种特殊情况，如果当前 commit 用于撤销以前的 commit，则必须以revert:开头，后面跟着被撤销 Commit 的 Header。   
+
+***[提交信息规范参考](https://segmentfault.com/a/1190000009048911)*** 
