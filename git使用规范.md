@@ -47,3 +47,5 @@ develop分支一般是主开发分支，develop分支源码始终体现下个发
 
 ***[分支规范参考](https://www.oschina.net/translate/a-successful-git-branching-model)***    
 
+![](http://p1ibqa9uh.bkt.clouddn.com/18-1-29/38482669.jpg)      
+
